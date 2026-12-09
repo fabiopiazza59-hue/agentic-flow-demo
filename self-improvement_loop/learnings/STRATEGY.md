@@ -127,3 +127,4 @@ Append-only insights. Newest at the bottom.
 - (2026-12-04) 2026-12-04: PASS, beat baseline; closest None, worst None.
 - (2026-12-07) 2026-12-07: FAIL, did not beat baseline; closest None, worst None.
 - (2026-12-08) 2026-12-08: FAIL, beat baseline; closest None, worst None.
+- (2026-12-09) 2026-12-09: PASS, beat baseline; closest None, worst None.
