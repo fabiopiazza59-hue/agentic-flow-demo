@@ -384,3 +384,9 @@ The miss was **pure magnitude, not direction** — all analysts were up, but the
 - **What went wrong:** right direction, magnitude off; final blend 256.33 missed by 1.19%.
 - **Likely culprit:** analyst `None` was furthest from actual and pulled the blend.
 - **Try next:** reduce weight on `None` under today's conditions and lean on `None`.
+
+## 2026-12-10 — FAIL (APE 1.72%)
+- Predicted 254.19 vs actual 249.89 (prior 257.55); dir hit: True; beat baseline: True; closest analyst: None.
+- **What went wrong:** right direction, magnitude off; final blend 254.19 missed by 1.72%.
+- **Likely culprit:** analyst `None` was furthest from actual and pulled the blend.
+- **Try next:** reduce weight on `None` under today's conditions and lean on `None`.
