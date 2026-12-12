@@ -221,3 +221,7 @@ Every missed prediction (>1% error), newest at the bottom. The tail of this file
 ## 2026-12-10 — FAIL (APE 1.72%)
 - Predicted 254.19 vs actual 249.89 (prior center 254.19, σ 2.43%); adjustment 0.0σ; caps: []; dir hit: True; beat baseline: True.
 - Miss was magnitude-only; the adjustment was too timid or the prior center was off.
+
+## 2026-12-11 — FAIL (APE 1.17%)
+- Predicted 249.44 vs actual 252.39 (prior center 249.44, σ 2.49%); adjustment 0.0σ; caps: []; dir hit: False; beat baseline: False.
+- Miss was directional; the adjustment moved the wrong way or was oversized.
