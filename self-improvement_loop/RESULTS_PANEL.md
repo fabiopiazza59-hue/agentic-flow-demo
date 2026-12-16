@@ -5,6 +5,8 @@ _30 US large caps a session. Every name's free baseline is its latest pre-open t
 ## Verdict
 ❌ **No edge yet** — the LLM's gain over the free baseline is not distinguishable from noise (56 sessions, 1678 name-forecasts; mean daily APE gain -0.001%, CS [-0.008%, +0.006%]).
 
+**Pending (2026-12-17):** 30 names, 30 anchored on a live pre-open trade, the LLM moved 0 off their anchor.
+
 | Daily metric (mean over names) | Mean | 95% CS | Verdict |
 |---|---|---|---|
 | APE gain: LLM vs free baseline | -0.001% | [-0.008%, +0.006%] | ≈ not distinguishable |

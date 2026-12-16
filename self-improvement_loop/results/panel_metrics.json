@@ -1089,7 +1089,12 @@
     "llm_cover80": 0.78126026272578,
     "n_moved": 0.6785714285714286
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-17",
+    "n": 30,
+    "n_moved": 0,
+    "n_live": 30
+  },
   "state": {
     "llm_enabled": true,
     "why": "undecided",
