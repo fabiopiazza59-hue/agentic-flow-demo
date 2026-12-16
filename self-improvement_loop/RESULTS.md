@@ -3,9 +3,9 @@
 _Auto-generated after every run. Verdicts use pre-open forecasts only and anytime-valid 95% confidence sequences, so they stay valid although this page is re-read daily. PASS = predicted close within ±1% of actual._
 
 ## Verdict
-❌ **No edge yet** — all-time MAPE 1.59% is nominally ahead of the free baseline 1.65% by 0.06%, but the difference is not distinguishable from noise (paired over 90 pre-open days: mean 0.06%, anytime-valid 95% CS [-0.031%, +0.156%]; fixed-sample 90% CI [0.00%, 0.26%], sign test p=0.2461).
+❌ **No edge yet** — all-time MAPE 1.58% is nominally ahead of the free baseline 1.64% by 0.06%, but the difference is not distinguishable from noise (paired over 91 pre-open days: mean 0.06%, anytime-valid 95% CS [-0.031%, +0.154%]; fixed-sample 90% CI [0.00%, 0.26%], sign test p=0.2945).
 
-**Awaiting score (2026-12-16):** close ≈ **251.09** (up, P(up) 54%, 80% interval 245.37–256.95) vs prior close 250.87; anchored to 251.09 (yfinance_ext, live, refreshed 2×).
+**Next forecast (2026-12-17):** close ≈ **250.55** (up, P(up) 55%, 80% interval 245.01–256.22) vs prior close 250.29; anchored to 250.55 (yfinance_ext, live, refreshed 0×).
 
 ## Scoreboard — all-time, pre-open forecasts only
 
@@ -13,22 +13,22 @@ _Every forecaster is scored as a calibrated predictive distribution (CRPS: lower
 
 | Metric | Model (arm A) | Random walk (prior close) | Free baseline (pre-open price) |
 |---|---|---|---|
-| Days | 90 | 90 | 90 |
-| MAPE | 1.59% | 1.73% | 1.65% |
-| CRPS | 1.29% | 1.37% | 1.34% |
-| 80% interval coverage | 80.00% | 74.44% | 80.00% |
-| 50% interval coverage | 52.22% | 53.33% | 55.56% |
-| Brier of P(up) | 0.220 | 0.250 | 0.231 |
+| Days | 91 | 91 | 91 |
+| MAPE | 1.58% | 1.71% | 1.64% |
+| CRPS | 1.28% | 1.36% | 1.33% |
+| 80% interval coverage | 80.22% | 74.73% | 80.22% |
+| 50% interval coverage | 52.75% | 53.85% | 56.04% |
+| Brier of P(up) | 0.221 | 0.250 | 0.232 |
 
 **Does the model add value?** Paired daily gains, anytime-valid 95% confidence sequences (valid although this page is re-read every day):
 
 | Comparison | Mean daily gain | 95% CS | Verdict |
 |---|---|---|---|
-| APE vs free baseline | 0.06% | [-0.031%, +0.156%] | ≈ not distinguishable |
-| APE vs random walk | 0.13% | [-0.111%, +0.381%] | ≈ not distinguishable |
-| CRPS vs free baseline | 0.05% | [-0.012%, +0.112%] | ≈ not distinguishable |
-| CRPS vs random walk | 0.08% | [-0.097%, +0.258%] | ≈ not distinguishable |
-| Direction (Brier of P(up)) vs random walk | 0.030 | [-0.012, +0.072] | ≈ not distinguishable |
+| APE vs free baseline | 0.06% | [-0.031%, +0.154%] | ≈ not distinguishable |
+| APE vs random walk | 0.13% | [-0.111%, +0.376%] | ≈ not distinguishable |
+| CRPS vs free baseline | 0.05% | [-0.012%, +0.111%] | ≈ not distinguishable |
+| CRPS vs random walk | 0.08% | [-0.095%, +0.256%] | ≈ not distinguishable |
+| Direction (Brier of P(up)) vs random walk | 0.029 | [-0.012, +0.071] | ≈ not distinguishable |
 
 ## Self-improvement lab — measured, not narrated
 
@@ -45,27 +45,27 @@ Aggregation rules are replayed over every pre-open day using only earlier data. 
 | best_recent | 1.80% | -0.22% | [-0.457%, +0.008%] | ≈ not distinguishable |
 | shrink_half | 1.64% | -0.07% | [-0.160%, +0.017%] | ≈ not distinguishable |
 
-- **Judge adjustment** (APE of blend − APE after the judge's clamped σ-move; v2 rows): n=56, mean 0.02%, CS [-0.029%, +0.062%] → judge **on**.
-- **Guardrail gates** (APE before − after the gates): n=56, mean -0.00%, CS [-0.015%, +0.012%] → gates **on**.
+- **Judge adjustment** (APE of blend − APE after the judge's clamped σ-move; v2 rows): n=57, mean 0.02%, CS [-0.028%, +0.061%] → judge **on**.
+- **Guardrail gates** (APE before − after the gates): n=57, mean -0.00%, CS [-0.015%, +0.012%] → gates **on**.
 - **Legacy v1 pipeline** (judge wrote the number) vs the plain mean of its own analysts: mean -0.17% over 34 pre-open days, CS [-0.407%, +0.059%] — ≈ not distinguishable (negative = the judge cost accuracy).
 
 ### Integrity & mechanism
 
 - **40 scored row(s) were created after their session opened** and are excluded from every verdict. They saw part of the tape they forecast. New post-open rows are refused (`--allow-late` to override), and the schedule now researches the evening before and only re-anchors in the morning.
-- **Pre-open coverage:** 20 of the last 20 sessions (since 2026-11-18) got a forecast written before the open.
-- **Live anchors:** 56 of 90 pre-open forecasts were anchored on a real after-hours/pre-market trade (the rest on the prior close — before v2 the quote feed silently echoed it).
-- **Gate effect** (ungated − gated APE, paired over 56 days): -0.00% 90% CI [-0.01%, 0.01%], gates helped on 5/9 decisive days (sign test p=1.0). Gates fired on 15 of them.
+- **Pre-open coverage:** 20 of the last 20 sessions (since 2026-11-19) got a forecast written before the open.
+- **Live anchors:** 57 of 91 pre-open forecasts were anchored on a real after-hours/pre-market trade (the rest on the prior close — before v2 the quote feed silently echoed it).
+- **Gate effect** (ungated − gated APE, paired over 57 days): -0.00% 90% CI [-0.01%, 0.01%], gates helped on 5/9 decisive days (sign test p=1.0). Gates fired on 16 of them.
 
 ## Metrics
 
 | Metric | All-time (pre-open) — verdict basis | Last 20 (all rows) | All-time (all rows) |
 |---|---|---|---|
-| Scored days | 90 | 20 | 130 |
-| PASS rate (±1%) | 42.22% | 45.00% | 43.85% |
-| Directional accuracy | 63.33% | 75.00% | 60.77% |
-| MAPE | 1.59% | 1.41% | 1.53% |
-| Baseline MAPE (random walk) | 1.73% | 1.90% | 1.62% |
-| Edge (baseline − model) | 0.13% | 0.49% | 0.09% |
+| Scored days | 91 | 20 | 131 |
+| PASS rate (±1%) | 42.86% | 45.00% | 44.27% |
+| Directional accuracy | 62.64% | 75.00% | 60.31% |
+| MAPE | 1.58% | 1.39% | 1.52% |
+| Baseline MAPE (random walk) | 1.71% | 1.91% | 1.61% |
+| Edge (baseline − model) | 0.13% | 0.52% | 0.09% |
 | Brier (confidence calib.) | 0.25 | 0.26 | 0.26 |
 
 ## Per-strategy scorecards
@@ -83,6 +83,7 @@ _(backfill seed rows are excluded from metrics and this table; they appear only 
 
 | Date | Predicted | Actual | APE | PASS | Dir hit | Beat baseline | Closest | Pre-open |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-16 | 251.09 | 250.29 | 0.32% | ✅ | ❌ | ❌ | — | ✅ |
 | 2026-12-15 | 254.00 | 250.87 | 1.25% | ❌ | ❌ | ❌ | — | ✅ |
 | 2026-12-14 | 253.20 | 253.28 | 0.03% | ✅ | ✅ | ✅ | — | ✅ |
 | 2026-12-11 | 249.44 | 252.39 | 1.17% | ❌ | ❌ | ❌ | — | ✅ |
@@ -102,23 +103,22 @@ _(backfill seed rows are excluded from metrics and this table; they appear only 
 | 2026-11-20 | 256.37 | 246.82 | 3.87% | ❌ | ✅ | ✅ | — | ✅ |
 | 2026-11-19 | 271.32 | 257.37 | 5.42% | ❌ | ❌ | ❌ | — | ✅ |
 | 2026-11-18 | 260.20 | 267.74 | 2.82% | ❌ | ✅ | ✅ | — | ✅ |
-| 2026-11-17 | 256.01 | 257.89 | 0.73% | ✅ | ❌ | ❌ | — | ✅ |
 
 ## 🅰️/🅱️ A/B test — ensemble+gates vs raven-style prior+pulse
 
 _Both arms forecast the same sessions from the same pre-open snapshot (paired test). Only days on which both forecasts were written before the open count._
 
-**Verdict:** Arm A leads on paired MAPE (mean daily delta 0.06% in A's favor over 82 pre-open days); B wins 29/62 decisive days (sign test p=0.7035, descriptive); anytime-valid 95% CS [-0.207%, +0.087%] includes zero — not distinguishable from noise.
+**Verdict:** Arm A leads on paired MAPE (mean daily delta 0.06% in A's favor over 83 pre-open days); B wins 29/62 decisive days (sign test p=0.7035, descriptive); anytime-valid 95% CS [-0.204%, +0.086%] includes zero — not distinguishable from noise.
 
-**B's awaiting score (2026-12-16):** close ≈ **251.09** (up, adj 0.0σ, 0 evidence items).
+**B's next forecast (2026-12-17):** close ≈ **250.55** (up, adj 0.0σ, 0 evidence items).
 
 | All-time, pre-open | A — ensemble+gates | B — raven prior+pulse |
 |---|---|---|
-| Scored days | 90 | 82 |
-| PASS rate (±1%) | 42.22% | 43.90% |
-| Directional accuracy | 63.33% | 64.63% |
-| MAPE | 1.59% | 1.71% |
+| Scored days | 91 | 83 |
+| PASS rate (±1%) | 42.86% | 44.58% |
+| Directional accuracy | 62.64% | 63.86% |
+| MAPE | 1.58% | 1.70% |
 | Edge vs free baseline | 0.06% | -0.00% |
 
-Clean paired days: 82 (of 105 paired); B wins 29/62 decisive; mean daily APE delta (A−B) -0.06%; CRPS delta (A−B) anytime-valid 95% CS [-0.142%, +0.057%] (undecided).
+Clean paired days: 83 (of 106 paired); B wins 29/62 decisive; mean daily APE delta (A−B) -0.06%; CRPS delta (A−B) anytime-valid 95% CS [-0.141%, +0.055%] (undecided).
 _This is a research experiment, not financial advice._
