@@ -5,7 +5,7 @@ _Auto-generated after every run. Verdicts use pre-open forecasts only and anytim
 ## Verdict
 ❌ **No edge yet** — all-time MAPE 1.58% is nominally ahead of the free baseline 1.64% by 0.06%, but the difference is not distinguishable from noise (paired over 91 pre-open days: mean 0.06%, anytime-valid 95% CS [-0.031%, +0.154%]; fixed-sample 90% CI [0.00%, 0.26%], sign test p=0.2945).
 
-**Next forecast (2026-12-17):** close ≈ **250.55** (up, P(up) 55%, 80% interval 245.01–256.22) vs prior close 250.29; anchored to 250.55 (yfinance_ext, live, refreshed 0×).
+**Next forecast (2026-12-17):** close ≈ **250.36** (up, P(up) 51%, 80% interval 244.82–256.03) vs prior close 250.29; anchored to 250.36 (yfinance_ext, live, refreshed 1×).
 
 ## Scoreboard — all-time, pre-open forecasts only
 
@@ -110,7 +110,7 @@ _Both arms forecast the same sessions from the same pre-open snapshot (paired te
 
 **Verdict:** Arm A leads on paired MAPE (mean daily delta 0.06% in A's favor over 83 pre-open days); B wins 29/62 decisive days (sign test p=0.7035, descriptive); anytime-valid 95% CS [-0.204%, +0.086%] includes zero — not distinguishable from noise.
 
-**B's next forecast (2026-12-17):** close ≈ **250.55** (up, adj 0.0σ, 0 evidence items).
+**B's next forecast (2026-12-17):** close ≈ **250.36** (up, adj 0.0σ, 0 evidence items).
 
 | All-time, pre-open | A — ensemble+gates | B — raven prior+pulse |
 |---|---|---|
