@@ -1,40 +1,40 @@
 {
-  "n_sessions": 58,
-  "n_forecasts": 1738,
+  "n_sessions": 59,
+  "n_forecasts": 1768,
   "n_late_rows": 0,
   "cs": {
     "ape_gain_vs_anchor": {
-      "n": 58,
-      "mean": -1.18e-05,
-      "lo": -8.122e-05,
-      "hi": 5.762e-05,
+      "n": 59,
+      "mean": -1.156e-05,
+      "lo": -7.974e-05,
+      "hi": 5.662e-05,
       "alpha": 0.05,
       "t_star": 120,
       "decision": "undecided"
     },
     "ape_gain_vs_rw": {
-      "n": 58,
-      "mean": 0.00118034,
-      "lo": -7.985e-05,
-      "hi": 0.00244054,
+      "n": 59,
+      "mean": 0.00118312,
+      "lo": -5.45e-05,
+      "hi": 0.00242073,
       "alpha": 0.05,
       "t_star": 120,
       "decision": "undecided"
     },
     "crps_gain_vs_anchor": {
-      "n": 58,
-      "mean": -6.6e-06,
-      "lo": -6.193e-05,
-      "hi": 4.872e-05,
+      "n": 59,
+      "mean": -6.38e-06,
+      "lo": -6.072e-05,
+      "hi": 4.796e-05,
       "alpha": 0.05,
       "t_star": 120,
       "decision": "undecided"
     },
     "direction_gain_vs_anchor": {
-      "n": 58,
-      "mean": -0.00077543,
-      "lo": -0.002016,
-      "hi": 0.00046514,
+      "n": 59,
+      "mean": -0.0007617,
+      "lo": -0.00198075,
+      "hi": 0.00045735,
       "alpha": 0.05,
       "t_star": 120,
       "decision": "undecided"
@@ -49,10 +49,10 @@
       "decision": "undecided"
     },
     "anchor_gain_vs_rw": {
-      "n": 58,
-      "mean": 0.00119214,
-      "lo": -4.904e-05,
-      "hi": 0.00243332,
+      "n": 59,
+      "mean": 0.00119468,
+      "lo": -2.426e-05,
+      "hi": 0.00241362,
       "alpha": 0.05,
       "t_star": 120,
       "decision": "undecided"
@@ -928,199 +928,214 @@
       "anchor_mape": 0.015379033990049843,
       "rw_mape": 0.014587522392603991,
       "n_moved": 0
+    },
+    {
+      "date": "2026-12-21",
+      "n_names": 30,
+      "ape_gain_vs_anchor": 2.507930667928653e-06,
+      "ape_gain_vs_rw": 0.0013440994540348376,
+      "crps_gain_vs_anchor": 6.640120114823067e-06,
+      "direction_gain_vs_anchor": 3.4768579261906796e-05,
+      "anchor_gain_vs_rw": 0.0013415915233669089,
+      "rank_ic": null,
+      "llm_cover80": 1.0,
+      "llm_mape": 0.009898451774683428,
+      "anchor_mape": 0.009900959705351356,
+      "rw_mape": 0.011242551228718265,
+      "n_moved": 0
     }
   ],
   "per_name": {
     "AAPL": {
-      "n": 58,
-      "llm": 0.011539437426823075,
-      "anchor": 0.011509100573840119,
+      "n": 59,
+      "llm": 0.01151185406616607,
+      "anchor": 0.011481783609756487,
       "moved": 1
     },
     "ADBE": {
-      "n": 58,
-      "llm": 0.01948766237156144,
-      "anchor": 0.01948789127080183,
+      "n": 59,
+      "llm": 0.019375700098603534,
+      "anchor": 0.01937592511819578,
       "moved": 0
     },
     "AMD": {
-      "n": 58,
-      "llm": 0.03887425018318414,
-      "anchor": 0.03905041301655809,
+      "n": 59,
+      "llm": 0.03853693316766281,
+      "anchor": 0.03871011019030161,
       "moved": 3
     },
     "AMZN": {
-      "n": 58,
-      "llm": 0.016823080647409595,
-      "anchor": 0.016823063124573937,
+      "n": 59,
+      "llm": 0.016754821124308802,
+      "anchor": 0.016754803898470356,
       "moved": 0
     },
     "AVGO": {
-      "n": 58,
-      "llm": 0.02627601795015207,
-      "anchor": 0.02631464042068455,
+      "n": 59,
+      "llm": 0.026173638741564115,
+      "anchor": 0.026211606593951976,
       "moved": 5
     },
     "BAC": {
-      "n": 58,
-      "llm": 0.01080145980466117,
-      "anchor": 0.010871237183529394,
+      "n": 59,
+      "llm": 0.010661751466377798,
+      "anchor": 0.010730346177807576,
       "moved": 1
     },
     "CAT": {
-      "n": 58,
-      "llm": 0.024161875571155678,
-      "anchor": 0.024032082509573845,
+      "n": 59,
+      "llm": 0.02397651816152815,
+      "anchor": 0.023848924982346007,
       "moved": 1
     },
     "COST": {
-      "n": 58,
-      "llm": 0.009360897416789719,
-      "anchor": 0.009340659468802541,
+      "n": 59,
+      "llm": 0.009363413317429153,
+      "anchor": 0.009343518385509553,
       "moved": 1
     },
     "CRM": {
-      "n": 58,
-      "llm": 0.01836268498627248,
-      "anchor": 0.018364010426481784,
+      "n": 59,
+      "llm": 0.018367851086868694,
+      "anchor": 0.0183691540619897,
       "moved": 0
     },
     "CVX": {
-      "n": 58,
-      "llm": 0.011974917033943586,
-      "anchor": 0.012046497453372215,
+      "n": 59,
+      "llm": 0.012082245151597957,
+      "anchor": 0.012152612343578643,
       "moved": 1
     },
     "DIS": {
-      "n": 58,
-      "llm": 0.011012901670308235,
-      "anchor": 0.010960150969962801,
+      "n": 59,
+      "llm": 0.010979228843631407,
+      "anchor": 0.010927372222952845,
       "moved": 2
     },
     "GOOGL": {
-      "n": 58,
-      "llm": 0.015913227884481712,
-      "anchor": 0.016044767380936263,
+      "n": 59,
+      "llm": 0.01598522915235702,
+      "anchor": 0.016114749453070547,
       "moved": 2
     },
     "HD": {
-      "n": 58,
-      "llm": 0.01272688424902965,
-      "anchor": 0.012766659094647333,
+      "n": 59,
+      "llm": 0.012750747610137407,
+      "anchor": 0.012789848305829365,
       "moved": 1
     },
     "JNJ": {
-      "n": 58,
-      "llm": 0.013755886675500874,
-      "anchor": 0.013691508307201575,
+      "n": 59,
+      "llm": 0.013525233672478022,
+      "anchor": 0.013461946462963456,
       "moved": 1
     },
     "JPM": {
-      "n": 58,
-      "llm": 0.011724229475402642,
-      "anchor": 0.011671409787663064,
+      "n": 59,
+      "llm": 0.011554876408874174,
+      "anchor": 0.011503007372141728,
       "moved": 1
     },
     "KO": {
-      "n": 58,
-      "llm": 0.008429008369158317,
-      "anchor": 0.008359543434699513,
+      "n": 59,
+      "llm": 0.00841036719378069,
+      "anchor": 0.008342079631092373,
       "moved": 1
     },
     "LLY": {
-      "n": 58,
-      "llm": 0.012678014050215833,
-      "anchor": 0.012786480600978102,
+      "n": 59,
+      "llm": 0.012494981721833172,
+      "anchor": 0.012601609856480825,
       "moved": 3
     },
     "MA": {
-      "n": 58,
-      "llm": 0.011354071753093269,
-      "anchor": 0.011393391582087898,
+      "n": 59,
+      "llm": 0.011269395962686118,
+      "anchor": 0.011308049353901178,
       "moved": 1
     },
     "META": {
-      "n": 56,
-      "llm": 0.020884138161874257,
-      "anchor": 0.020884290420712406,
+      "n": 57,
+      "llm": 0.020699868249200837,
+      "anchor": 0.020700017836831296,
       "moved": 0
     },
     "MSFT": {
-      "n": 58,
-      "llm": 0.015472155026888984,
-      "anchor": 0.015408414638438943,
+      "n": 59,
+      "llm": 0.015370259269316382,
+      "anchor": 0.015307647255681343,
       "moved": 2
     },
     "NFLX": {
-      "n": 58,
-      "llm": 0.017008306786134218,
-      "anchor": 0.017011568021229658,
+      "n": 59,
+      "llm": 0.017098947476635568,
+      "anchor": 0.017103497114427695,
       "moved": 0
     },
     "NVDA": {
-      "n": 58,
-      "llm": 0.029563158676203485,
-      "anchor": 0.029191439552259217,
+      "n": 59,
+      "llm": 0.029101632723980277,
+      "anchor": 0.028736213924170657,
       "moved": 5
     },
     "ORCL": {
-      "n": 58,
-      "llm": 0.03228756639886326,
-      "anchor": 0.032009672332905255,
+      "n": 59,
+      "llm": 0.031743121956924976,
+      "anchor": 0.03146965776229395,
       "moved": 2
     },
     "PEP": {
-      "n": 58,
-      "llm": 0.010970395144404625,
-      "anchor": 0.010970374518697486,
+      "n": 59,
+      "llm": 0.011079539482790364,
+      "anchor": 0.011079519206671481,
       "moved": 0
     },
     "PG": {
-      "n": 58,
-      "llm": 0.009580418102981896,
-      "anchor": 0.009639052701370384,
+      "n": 59,
+      "llm": 0.00954927531361013,
+      "anchor": 0.00960691610524627,
       "moved": 1
     },
     "TSLA": {
-      "n": 58,
-      "llm": 0.023853154937638923,
-      "anchor": 0.02385379142633544,
+      "n": 59,
+      "llm": 0.023533709130340856,
+      "anchor": 0.02353433483109336,
       "moved": 0
     },
     "UNH": {
-      "n": 58,
-      "llm": 0.016687710551532134,
-      "anchor": 0.016621306756446325,
+      "n": 59,
+      "llm": 0.016483604593917203,
+      "anchor": 0.016418472094402475,
       "moved": 1
     },
     "V": {
-      "n": 58,
-      "llm": 0.010985659965143434,
-      "anchor": 0.010985675952449914,
+      "n": 59,
+      "llm": 0.010915055485461726,
+      "anchor": 0.010915071201796911,
       "moved": 0
     },
     "WMT": {
-      "n": 58,
-      "llm": 0.011483806941393278,
-      "anchor": 0.011512845225067568,
+      "n": 59,
+      "llm": 0.011301704051524001,
+      "anchor": 0.011330250160898727,
       "moved": 1
     },
     "XOM": {
-      "n": 58,
-      "llm": 0.012573863957918985,
-      "anchor": 0.01264778640960211,
+      "n": 59,
+      "llm": 0.012565137001161278,
+      "anchor": 0.01263780652993452,
       "moved": 1
     }
   },
   "mean": {
-    "llm_mape": 0.016544342119843732,
-    "anchor_mape": 0.016532542608690866,
-    "rw_mape": 0.0177246862971696,
-    "llm_cover80": 0.7865041617122474,
-    "n_moved": 0.6551724137931034
+    "llm_mape": 0.016431699910603725,
+    "anchor_mape": 0.01642014289846477,
+    "rw_mape": 0.017614819601094154,
+    "llm_cover80": 0.7901227352425483,
+    "n_moved": 0.6440677966101694
   },
   "pending": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "n": 30,
     "n_moved": 0,
     "n_live": 30
@@ -1128,7 +1143,7 @@
   "state": {
     "llm_enabled": true,
     "why": "undecided",
-    "n_sessions": 58
+    "n_sessions": 59
   },
   "evolution": [
     {
@@ -1146,10 +1161,10 @@
       "why": null,
       "rationale": "The failure cases show positive overnight gaps systematically followed by negative realized moves off the anchor (and vice versa), indicating the pre-open anchor overshoots and regular sessions mean-revert the gap. This strategy exploits that by fading unexplained overnight gaps while still respecting genuine catalysts, directly targeting the directional errors the current always-zero behavior leaves on the table.",
       "stats": {
-        "n": 53,
-        "mean": -6.862e-05,
-        "lo": -0.00024897,
-        "hi": 0.00011173,
+        "n": 54,
+        "mean": -6.74e-05,
+        "lo": -0.00024426,
+        "hi": 0.00010946,
         "decision": "undecided",
         "alpha": 0.025
       }
@@ -1161,10 +1176,10 @@
       "why": null,
       "rationale": "The champion moved almost nothing (2.2% of names) and realized moves were overwhelmingly opposite the overnight gap, so the market is systematically unwinding gaps the strategy left untouched at 0. This variant tells the analyst to actively fade sizeable, catalyst-free gaps while still staying flat on tiny gaps and genuine pending catalysts, differing from p1 by conditioning the fade on catalyst presence rather than blanket gap-fading.",
       "stats": {
-        "n": 52,
-        "mean": -1.977e-05,
-        "lo": -0.00019077,
-        "hi": 0.00015123,
+        "n": 53,
+        "mean": -1.944e-05,
+        "lo": -0.00018705,
+        "hi": 0.00014816,
         "decision": "undecided",
         "alpha": 0.008333333333333333
       }
