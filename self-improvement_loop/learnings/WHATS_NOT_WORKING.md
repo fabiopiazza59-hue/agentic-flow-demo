@@ -3,7 +3,7 @@
 _Auto-generated each scoring run from the full scored history._
 
 ## What keeps going wrong
-- 77 of 136 scored predictions FAILED (>1% error); mean error on misses 2.39%.
+- 77 of 137 scored predictions FAILED (>1% error); mean error on misses 2.39%.
 - Directional misses: 38; magnitude-only misses: 39.
 - Overconfident misses (conf ≥ 0.6): 7.
 
