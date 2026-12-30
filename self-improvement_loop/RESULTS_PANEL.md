@@ -3,20 +3,20 @@
 _30 US large caps a session. Every name's free baseline is its latest pre-open trade (the anchor); the LLM may move it by at most ±0.5σ. Verdicts average each metric over the names of a session and read an anytime-valid 95% confidence sequence on that daily series, so they stay valid although this page is regenerated daily. Pre-open forecasts only. Design: [spec/panel.md](spec/panel.md)._
 
 ## Verdict
-❌ **No edge yet** — the LLM's gain over the free baseline is not distinguishable from noise (62 sessions, 1858 name-forecasts; mean daily APE gain -0.001%, CS [-0.008%, +0.005%]).
+❌ **No edge yet** — the LLM's gain over the free baseline is not distinguishable from noise (63 sessions, 1888 name-forecasts; mean daily APE gain -0.001%, CS [-0.007%, +0.005%]).
 
-**Pending (2026-12-29):** 30 names, 30 anchored on a live pre-open trade, the LLM moved 0 off their anchor.
+**Pending (2026-12-30):** 30 names, 30 anchored on a live pre-open trade, the LLM moved 0 off their anchor.
 
 | Daily metric (mean over names) | Mean | 95% CS | Verdict |
 |---|---|---|---|
-| APE gain: LLM vs free baseline | -0.001% | [-0.008%, +0.005%] | ≈ not distinguishable |
-| CRPS gain: LLM vs free baseline | -0.001% | [-0.006%, +0.005%] | ≈ not distinguishable |
+| APE gain: LLM vs free baseline | -0.001% | [-0.007%, +0.005%] | ≈ not distinguishable |
+| CRPS gain: LLM vs free baseline | -0.001% | [-0.006%, +0.004%] | ≈ not distinguishable |
 | Rank IC (adjustment vs realized move off the anchor) | -0.019 | [-0.239, +0.200] | ≈ not distinguishable |
 | Direction (Brier of P(up)) vs free baseline | -0.0007 | [-0.002, +0.000] | ≈ not distinguishable |
-| APE gain: LLM vs prior close | 0.116% | [-0.002%, +0.233%] | ≈ not distinguishable |
-| APE gain: anchor vs prior close (the free information itself) | 0.117% | [+0.001%, +0.233%] | ✅ better |
+| APE gain: LLM vs prior close | 0.114% | [-0.002%, +0.230%] | ≈ not distinguishable |
+| APE gain: anchor vs prior close (the free information itself) | 0.115% | [+0.001%, +0.229%] | ✅ better |
 
-MAPE — LLM 1.61%, free baseline 1.61%, prior close 1.73%; LLM 80% interval coverage 79.33%; names moved per session 0.6. LLM is **on**.
+MAPE — LLM 1.59%, free baseline 1.59%, prior close 1.71%; LLM 80% interval coverage 79.60%; names moved per session 0.6. LLM is **on**.
 
 ## Prompt evolution — shadow challengers, promoted only on proof
 
@@ -25,42 +25,42 @@ _Challenger prompts run on the same snapshot without shipping. One replaces the 
 | Variant | Status | Parent | Sessions | Gain vs champion | CS (α_k) | Note |
 |---|---|---|---|---|---|---|
 | p0 | champion | — | — | — | — | seed: the hand-written panel prompt |
-| p1 | challenger | p0 | 57 | -0.006% | [-0.023%, +0.010%] (α=0.0250) | The failure cases show positive overnight gaps systematically followed by negative realized moves off the anchor (and vi |
-| p2 | challenger | p0 | 56 | -0.002% | [-0.018%, +0.014%] (α=0.0083) | The champion moved almost nothing (2.2% of names) and realized moves were overwhelmingly opposite the overnight gap, so  |
+| p1 | challenger | p0 | 58 | -0.006% | [-0.023%, +0.010%] (α=0.0250) | The failure cases show positive overnight gaps systematically followed by negative realized moves off the anchor (and vi |
+| p2 | challenger | p0 | 57 | -0.002% | [-0.017%, +0.014%] (α=0.0083) | The champion moved almost nothing (2.2% of names) and realized moves were overwhelmingly opposite the overnight gap, so  |
 
 ## Per name (pre-open forecasts)
 
 | Name | Sessions | LLM MAPE | Free-baseline MAPE | Days moved |
 |---|---|---|---|---|
-| AAPL | 62 | 1.12% | 1.12% | 1 |
-| ADBE | 62 | 1.92% | 1.92% | 0 |
-| AMD | 62 | 3.77% | 3.78% | 3 |
-| AMZN | 62 | 1.62% | 1.62% | 0 |
-| AVGO | 62 | 2.55% | 2.55% | 5 |
-| BAC | 62 | 1.06% | 1.06% | 1 |
-| CAT | 62 | 2.31% | 2.30% | 1 |
-| COST | 62 | 0.92% | 0.92% | 1 |
-| CRM | 62 | 1.79% | 1.79% | 0 |
-| CVX | 62 | 1.21% | 1.22% | 1 |
-| DIS | 62 | 1.09% | 1.08% | 2 |
-| GOOGL | 62 | 1.56% | 1.57% | 2 |
-| HD | 62 | 1.23% | 1.24% | 1 |
-| JNJ | 62 | 1.30% | 1.30% | 1 |
-| JPM | 62 | 1.12% | 1.12% | 1 |
-| KO | 62 | 0.83% | 0.82% | 1 |
-| LLY | 62 | 1.22% | 1.23% | 3 |
-| MA | 62 | 1.14% | 1.14% | 1 |
-| META | 60 | 2.02% | 2.02% | 0 |
-| MSFT | 62 | 1.49% | 1.49% | 2 |
-| NFLX | 62 | 1.67% | 1.67% | 0 |
-| NVDA | 62 | 2.88% | 2.84% | 5 |
-| ORCL | 62 | 3.11% | 3.08% | 2 |
-| PEP | 62 | 1.11% | 1.11% | 0 |
-| PG | 62 | 0.94% | 0.95% | 1 |
-| TSLA | 62 | 2.27% | 2.27% | 0 |
-| UNH | 62 | 1.63% | 1.62% | 1 |
-| V | 62 | 1.09% | 1.09% | 0 |
-| WMT | 62 | 1.11% | 1.11% | 1 |
-| XOM | 62 | 1.24% | 1.25% | 1 |
+| AAPL | 63 | 1.11% | 1.10% | 1 |
+| ADBE | 63 | 1.90% | 1.90% | 0 |
+| AMD | 63 | 3.74% | 3.75% | 3 |
+| AMZN | 63 | 1.60% | 1.60% | 0 |
+| AVGO | 63 | 2.54% | 2.54% | 5 |
+| BAC | 63 | 1.04% | 1.05% | 1 |
+| CAT | 63 | 2.28% | 2.27% | 1 |
+| COST | 63 | 0.91% | 0.91% | 1 |
+| CRM | 63 | 1.76% | 1.76% | 0 |
+| CVX | 63 | 1.21% | 1.22% | 1 |
+| DIS | 63 | 1.07% | 1.07% | 2 |
+| GOOGL | 63 | 1.56% | 1.57% | 2 |
+| HD | 63 | 1.22% | 1.22% | 1 |
+| JNJ | 63 | 1.29% | 1.28% | 1 |
+| JPM | 63 | 1.11% | 1.10% | 1 |
+| KO | 63 | 0.82% | 0.81% | 1 |
+| LLY | 63 | 1.21% | 1.22% | 3 |
+| MA | 63 | 1.12% | 1.13% | 1 |
+| META | 61 | 2.00% | 2.00% | 0 |
+| MSFT | 63 | 1.48% | 1.47% | 2 |
+| NFLX | 63 | 1.68% | 1.68% | 0 |
+| NVDA | 63 | 2.85% | 2.82% | 5 |
+| ORCL | 63 | 3.09% | 3.07% | 2 |
+| PEP | 63 | 1.10% | 1.10% | 0 |
+| PG | 63 | 0.93% | 0.93% | 1 |
+| TSLA | 63 | 2.23% | 2.23% | 0 |
+| UNH | 63 | 1.60% | 1.60% | 1 |
+| V | 63 | 1.07% | 1.07% | 0 |
+| WMT | 63 | 1.09% | 1.09% | 1 |
+| XOM | 63 | 1.24% | 1.25% | 1 |
 
 _Research experiment, not financial advice._
